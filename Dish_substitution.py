@@ -15,7 +15,7 @@ MND = {
     "energy_kcal": (2638.95, 2216.85), "carb_g": (130, 130),
     "fiber_g": (38, 25), "protein_g": (56, 46), "vitamin_c_mg": (90, 75),
     "vitamin_a_rae_ug": (900, 700), "thiamine_mg": (1.2, 1.1),
-    "niacin_mg": (16, 14),
+    "riboflavin_mg": (1.3, 1.1), "niacin_mg": (16, 14),
     "calcium_mg": (1000, 1000), "copper_mg": (0.9, 0.9), "iron_mg": (8, 18),
     "phosphorus_mg": (700, 700), "zinc_mg": (11, 8), "potassium_mg": (3400, 2600),
 }
